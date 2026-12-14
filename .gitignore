@@ -23,4 +23,11 @@ dist-ssr
 *.sln
 *.sw?
 
+# Environment files / secrets (never commit)
 .env
+.env.*
+*.env
+!.env.example
+
+# Claude Code local settings
+.claude/settings.local.json
