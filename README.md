@@ -25,7 +25,7 @@ This repo is also a working demo of building and maintaining a project with [Cla
 
 ### Prerequisites
 
-- Node.js 20 or newer
+- Node.js 20.19+ or 22.13+ (required by Vite 8 and ESLint 10)
 - npm
 
 ### Install and run
